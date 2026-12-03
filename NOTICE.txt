@@ -1,0 +1,23 @@
+O·C·E·A·N Planetarium · Infinity Ovum Path (Eierhelix)
+Copyright (C) 2025–2026 Benjamin Thorsten Unger · https://o-c-e-a-n.de
+
+Dieses Programm ist freie Software: Sie können es unter den Bedingungen der
+GNU Affero General Public License, Version 3 (AGPL-3.0-only), weitergeben
+und/oder verändern. Der vollständige Lizenztext steht in LICENSE.txt.
+Wer eine veränderte Fassung im Netz bereitstellt, muss den Quelltext dieser
+Fassung ebenfalls unter der AGPL zugänglich machen.
+
+This program is free software: you can redistribute it and/or modify it under
+the terms of the GNU Affero General Public License, version 3 (AGPL-3.0-only).
+It is distributed WITHOUT ANY WARRANTY. See LICENSE.txt for the full text.
+
+NAMEN / NAMES
+Die Lizenz umfasst den Code, nicht die Namen. „O·C·E·A·N“, „TSDE“,
+„Eierhelix“, „Egg Helix“ und „Infinity Ovum Path“ sind Namen von
+Benjamin Thorsten Unger und dürfen für veränderte Fassungen nicht ohne
+Zustimmung verwendet werden (AGPL-3.0 § 7 e).
+The license covers the code, not the names above. Modified versions must not
+use them without permission (AGPL-3.0 section 7 e).
+
+ENTHALTENE FREMDSOFTWARE / THIRD-PARTY
+three.js – MIT License, Copyright © 2010–2023 three.js authors (siehe lib/THREE-LICENSE.txt)
