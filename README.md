@@ -16,5 +16,5 @@ Mehr: https://o-c-e-a-n.de/time-os/ · Feedback: https://o-c-e-a-n.de/time-os/#f
 
 - **Planetarium / Infinity Ovum Path (Eierhelix):** AGPL-3.0, siehe [NOTICE.txt](NOTICE.txt) und [LICENSE.txt](LICENSE.txt). Die Namen O·C·E·A·N, TSDE, Eierhelix und Infinity Ovum Path sind von der Lizenz ausgenommen (AGPL-3.0 § 7 e).
 - Fremdsoftware in der App (three.js MIT, hls.js, mp4box.js, Schriften IBM Plex / JetBrains Mono, N64-Kern) liegt mit ihren Lizenztexten in der APK.
-- Forms-Add-on: PolyForm Small Business.
+- **TSDE Forms und FlowCell:** Closed Source, TSDE Forms Lizenz 1.1 (Text in der App unter Einstellungen › System › Add-ons). Forms in Versionen bis 1.0.207: PolyForm Small Business.
 - Alles Übrige: © Benjamin Thorsten Unger, alle Rechte vorbehalten.
